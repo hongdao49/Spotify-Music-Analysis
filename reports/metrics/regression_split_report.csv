@@ -1,0 +1,2 @@
+﻿train_rows,test_rows,train_track_ids,test_track_ids,overlapping_track_ids,train_mean_popularity,test_mean_popularity,train_std_popularity,test_std_popularity,test_size_config,cv_splits
+186153,46572,141419,35355,0,41.13591508060574,41.09387614875891,18.187305324701686,18.20066158766774,0.2,5

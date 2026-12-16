@@ -1,0 +1,2 @@
+﻿mae,rmse,r2,configuration,model,cv_mean_mae,cv_std_mae
+7.2495289090804675,9.576133468936003,0.7231685950240154,audio_categorical,Ridge Regression,7.245846216701345,0.03519838935677705

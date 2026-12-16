@@ -1,0 +1,7 @@
+BAT DAU:
+1. Mo thu muc nay bang VS Code.
+2. Mo Terminal tai thu muc goc.
+3. Cai dat: py -m venv .venv ; .venv\Scripts\Activate.ps1 ; pip install -r requirements.txt
+4. Chay: python scripts/run_all.py
+5. Mo dashboard: streamlit run dashboard/app.py
+Doc README.md de xem huong dan day du.

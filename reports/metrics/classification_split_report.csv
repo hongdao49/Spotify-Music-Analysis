@@ -1,0 +1,2 @@
+﻿train_rows,test_rows,train_track_ids,test_track_ids,overlapping_track_ids,train_positive_rate,test_positive_rate,test_size_config,cv_splits
+186179,46546,141397,35377,0,0.15663957804048792,0.15664074249129892,0.2,5

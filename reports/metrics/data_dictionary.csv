@@ -1,0 +1,21 @@
+﻿column,dtype,missing,unique,description
+genre,string,0,27,Thể loại âm nhạc của bản ghi bài hát.
+artist_name,string,0,14564,Tên nghệ sĩ hoặc nhóm nghệ sĩ.
+track_name,string,0,148614,Tên bài hát; giá trị thiếu được thay bằng Unknown.
+track_id,string,0,176774,Mã định danh bài hát. Có thể xuất hiện ở nhiều thể loại; được sử dụng để nhóm khi chia train/test.
+popularity,int64,0,101,Điểm phổ biến từ 0 đến 100. Là biến mục tiêu của Regression và cơ sở tạo nhãn Classification.
+acousticness,float64,0,4734,"Mức độ tin cậy bài hát có đặc tính acoustic, trong khoảng 0–1."
+danceability,float64,0,1295,"Mức độ phù hợp của bài hát với hoạt động nhảy, trong khoảng 0–1."
+duration_ms,int64,0,70749,Thời lượng bài hát tính bằng mili giây.
+energy,float64,0,2517,"Mức năng lượng của bài hát, trong khoảng 0–1."
+instrumentalness,float64,0,5400,"Mức độ dự đoán bài hát không có giọng hát, trong khoảng 0–1."
+key,string,0,12,Tông nhạc được biểu diễn dưới dạng phân loại.
+liveness,float64,0,1732,"Khả năng bản ghi được thực hiện trực tiếp, trong khoảng 0–1."
+loudness,float64,0,27923,"Độ lớn âm thanh trung bình, tính bằng decibel (dB)."
+mode,string,0,2,Chế độ âm nhạc trưởng hoặc thứ.
+speechiness,float64,0,1641,"Mức độ hiện diện của lời nói trong bản ghi, trong khoảng 0–1."
+tempo,float64,0,78512,"Tốc độ nhịp điệu của bài hát, tính bằng BPM."
+time_signature,string,0,5,"Nhịp phách của bài hát, biểu diễn dưới dạng phân loại."
+valence,float64,0,1692,"Mức độ tích cực về mặt cảm xúc của bài hát, trong khoảng 0–1."
+duration_min,float64,0,70749,"Thời lượng bài hát tính bằng phút, được chuyển đổi từ duration_ms."
+popularity_class,int8,0,2,Nhãn nhị phân: 1 nếu popularity >= 60; ngược lại bằng 0.
